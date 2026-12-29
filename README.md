@@ -1,21 +1,16 @@
 # Weapon Forge
 
-Starter Fabric client mod for Minecraft 1.21.11.
+Client-side Fabric mod project for Minecraft 1.21.11 (Java 21).
 
-## Build
+- Press **P** to open the workshop.
+- The current screen is an early UI prototype.
+- Build on GitHub Actions with `.github/workflows/build.yml`.
 
-Requires Java 21 and Gradle 9.2.1 (or run the included GitHub Actions workflow).
+## Important when replacing an older repository version
 
-```bash
-gradle build
-```
+Delete obsolete Java source files from the repository before uploading this project.
+In particular, remove old `WeaponForgeScreen.java` and old `WorkshopScreen.java` files.
+The project uses Mojang official mappings, so its source imports must not be mixed with Yarn-mapped source files.
 
-The built mod will be in `build/libs/`.
-
-## In game
-
-Press **P** to open the first workshop UI prototype. Press **Esc** to close it.
-
-## Current scope
-
-This ZIP contains the project source and CI workflow. The workshop screen is an early UI prototype: the item preview, drag-and-drop editing, persistent weapon modifications, and real combat effects are not implemented yet.
+The current prototype is not yet a complete weapon editor: interactive item dragging,
+real enchantment changes, custom weapon models, and persistence are future work.
