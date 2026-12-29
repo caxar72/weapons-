@@ -3,13 +3,16 @@
   "id": "weaponforge",
   "version": "${version}",
   "name": "Weapon Forge",
-  "description": "A customizable weapon workshop with a purple magical interface.",
-  "authors": ["OpenAI"],
+  "description": "A customizable weapon workshop with a purple-themed interface.",
+  "authors": ["Weapon Forge Team"],
+  "license": "MIT",
   "environment": "client",
-  "entrypoints": { "client": ["com.weaponforge.WeaponForgeClient"] },
+  "entrypoints": {
+    "client": ["com.weaponforge.WeaponForgeClient"]
+  },
   "depends": {
-    "fabricloader": ">=0.18.2",
-    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
     "java": ">=21",
     "fabric-api": "*"
   }
